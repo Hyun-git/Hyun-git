@@ -65,9 +65,9 @@
 ### 📚 Recent Writing <sub>· <a href="https://hyun-git.github.io/study">전체 글 보기 ↗</a></sub>
 
 <!-- recent-writing:start -->
+- [이력 비서 만들기 2편](<https://hyun-git.github.io/personal-ai-chat-search-plan.html>) · 2026.12.14
 - [이력 비서 만들기 1편](<https://hyun-git.github.io/career-assistant-chat.html>) · 2026.12.11
 - [바이브로 시험 공부 사이트 만들어보기 -5: certshell.org 연결과 Google 색인](<https://hyun-git.github.io/mongodb-associate-developer-05-building-cert-shell.html>) · 2026.12.11
-- [SQLD 시험 후기: 2주 계획으로 시작해 합격까지](<https://hyun-git.github.io/sqld-exam-review.html>) · 2026.12.04
 <!-- recent-writing:end -->
 
 ---
