@@ -65,9 +65,9 @@
 ### 📚 Recent Writing <sub>· <a href="https://hyun-git.github.io/study">전체 글 보기 ↗</a></sub>
 
 <!-- recent-writing:start -->
+- [Codex 사용량이 빨리 줄어든 이유](<https://hyun-git.github.io/codex-subagent-model-routing.html>) · 2026.12.16
 - [이력 비서 만들기 2편](<https://hyun-git.github.io/personal-ai-chat-search-plan.html>) · 2026.12.14
 - [이력 비서 만들기 1편](<https://hyun-git.github.io/career-assistant-chat.html>) · 2026.12.11
-- [바이브로 시험 공부 사이트 만들어보기 -5: certshell.org 연결과 Google 색인](<https://hyun-git.github.io/mongodb-associate-developer-05-building-cert-shell.html>) · 2026.12.11
 <!-- recent-writing:end -->
 
 ---
