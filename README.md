@@ -66,8 +66,8 @@
 
 <!-- recent-writing:start -->
 - [Codex 사용량이 빨리 줄어든 이유](<https://hyun-git.github.io/codex-subagent-model-routing.html>) · 2026.12.16
+- [이력 비서 만들기 3편](<https://hyun-git.github.io/personal-ai-chat-implementation.html>) · 2026.12.16
 - [이력 비서 만들기 2편](<https://hyun-git.github.io/personal-ai-chat-search-plan.html>) · 2026.12.14
-- [이력 비서 만들기 1편](<https://hyun-git.github.io/career-assistant-chat.html>) · 2026.12.11
 <!-- recent-writing:end -->
 
 ---
