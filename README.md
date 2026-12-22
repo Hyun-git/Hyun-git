@@ -65,9 +65,9 @@
 ### 📚 Recent Writing <sub>· <a href="https://hyun-git.github.io/study">전체 글 보기 ↗</a></sub>
 
 <!-- recent-writing:start -->
+- [이력 비서 만들기 4편](<https://hyun-git.github.io/personal-ai-chat-rag-qa.html>) · 2026.12.21
 - [Codex 사용량이 빨리 줄어든 이유](<https://hyun-git.github.io/codex-subagent-model-routing.html>) · 2026.12.16
 - [이력 비서 만들기 3편](<https://hyun-git.github.io/personal-ai-chat-implementation.html>) · 2026.12.16
-- [이력 비서 만들기 2편](<https://hyun-git.github.io/personal-ai-chat-search-plan.html>) · 2026.12.14
 <!-- recent-writing:end -->
 
 ---
